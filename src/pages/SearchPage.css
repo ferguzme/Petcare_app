@@ -1,0 +1,29 @@
+.search__filters {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) auto;
+  align-items: end;
+  gap: var(--gutter);
+  margin-top: var(--space-24);
+}
+
+.search__submit {
+  min-width: 140px;
+}
+
+.search__summary {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-12);
+  margin: var(--space-24) 0 var(--space-16);
+}
+
+@media (max-width: 600px) {
+  .search__filters {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .search__submit {
+    width: 100%;
+  }
+}

@@ -1,0 +1,125 @@
+.profile__header {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  gap: var(--space-24);
+  align-items: center;
+  padding: var(--space-24);
+}
+
+.profile__image {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  object-position: center 40%;
+  border-radius: var(--radius-card);
+  background: var(--color-icon-bg);
+}
+
+.profile__info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-12);
+}
+
+.profile__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-8);
+}
+
+.profile__chip {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-6);
+  min-height: 32px;
+  padding: 0 var(--space-12);
+  border-radius: 999px;
+  background: var(--color-icon-bg);
+  color: var(--color-text);
+  font-size: var(--fs-meta);
+  font-weight: 500;
+}
+
+.profile__chip svg {
+  color: var(--color-primary);
+}
+
+.profile__price {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.profile__section {
+  margin-top: var(--space-32);
+}
+
+.profile__services {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.profile__service {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+
+.profile__service-price {
+  font-weight: 700;
+}
+
+.profile__duration {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-6);
+  flex: 1;
+}
+
+.profile__select {
+  align-self: flex-start;
+  margin-top: var(--space-8);
+}
+
+.profile__hours {
+  margin-top: var(--space-12);
+}
+
+.profile__average {
+  font-size: var(--fs-body);
+  font-weight: 400;
+  color: var(--color-text-secondary);
+}
+
+.profile__review {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+
+.star-rating {
+  display: inline-flex;
+  gap: 2px;
+}
+
+@media (max-width: 834px) {
+  .profile__header {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .profile__image {
+    aspect-ratio: 16 / 9;
+  }
+}
+
+@media (max-width: 600px) {
+  .profile__header {
+    padding: var(--space-16);
+  }
+
+  .profile__cta {
+    width: 100%;
+  }
+}

@@ -1,0 +1,27 @@
+.category-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-8);
+  height: 100%;
+}
+
+.category-card__icon {
+  display: grid;
+  place-items: center;
+  width: 56px;
+  height: 56px;
+  border-radius: var(--radius-card);
+  background: var(--color-icon-bg);
+  color: var(--color-primary);
+  margin-bottom: var(--space-4);
+}
+
+.category-card__description {
+  font-size: var(--fs-meta);
+  flex: 1;
+}
+
+.category-card__action {
+  margin-top: var(--space-8);
+}

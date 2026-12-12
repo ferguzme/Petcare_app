@@ -1,0 +1,31 @@
+.provider-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-12);
+  height: 100%;
+}
+
+.provider-card__image {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  object-position: center 40%;
+  border-radius: calc(var(--radius-card) - 4px);
+  background: var(--color-icon-bg);
+}
+
+.provider-card__body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  flex: 1;
+}
+
+.provider-card__category {
+  font-size: var(--fs-meta);
+}
+
+.provider-card__action {
+  align-self: flex-start;
+}

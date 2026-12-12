@@ -1,0 +1,35 @@
+.dialog-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  display: grid;
+  place-items: center;
+  padding: var(--space-16);
+  background: rgba(28, 26, 26, 0.5);
+}
+
+.dialog {
+  width: min(420px, 100%);
+  padding: var(--space-24);
+  border-radius: var(--radius-card);
+  background: var(--color-surface);
+  box-shadow: 0 16px 40px rgba(28, 26, 26, 0.25);
+}
+
+.dialog__title {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: var(--space-8);
+}
+
+.dialog__message {
+  color: var(--color-text-secondary);
+  margin-bottom: var(--space-24);
+}
+
+.dialog__actions {
+  display: flex;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: var(--space-12);
+}

@@ -1,0 +1,25 @@
+.status-badge {
+  display: inline-flex;
+  align-items: center;
+  min-height: 28px;
+  padding: 0 var(--space-12);
+  border-radius: 999px;
+  font-size: var(--fs-meta);
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.status-badge--pendiente {
+  color: var(--color-warning);
+  background: var(--color-warning-bg);
+}
+
+.status-badge--confirmada {
+  color: var(--color-success);
+  background: var(--color-success-bg);
+}
+
+.status-badge--rechazada {
+  color: var(--color-error);
+  background: var(--color-error-bg);
+}

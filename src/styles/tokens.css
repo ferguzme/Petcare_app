@@ -1,0 +1,71 @@
+:root {
+  /* Paleta (UI Kit PetCare) */
+  --color-primary: #2A6F97;        /* Encabezado, botones principales, enlaces, banner del Home */
+  --color-primary-dark: #225B7C;   /* Hover del botón primario */
+  --color-nav: #1D5A7A;            /* Barra de menú en escritorio y tablet */
+  --color-accent: #FF9900;         /* Acciones destacadas y subrayado de la opción activa */
+  --color-accent-dark: #E68A00;    /* Hover del botón de acento */
+  --color-success: #2E7D32;        /* Confirmaciones, estados positivos, descripción de categorías */
+  --color-success-dark: #256628;
+  --color-success-bg: #E8F5E9;
+  --color-warning: #8A5200;        /* Estado pendiente (texto) */
+  --color-warning-bg: #FFF3E0;     /* Estado pendiente (fondo) */
+  --color-error: #C62828;          /* Cancelar, rechazar y mensajes de error */
+  --color-error-bg: #FFEBEE;
+  --color-text: #1C1A1A;           /* Títulos y contenido */
+  --color-text-secondary: #5F6B73; /* Metadatos y textos de ayuda */
+  --color-icon-bg: #E6F1F8;        /* Contenedores de íconos */
+  --color-bg: #F4F9FC;             /* Fondo de secciones y pantallas */
+  --color-surface: #FFFFFF;        /* Campos, tarjetas */
+  --color-border: #E0E0E0;         /* Separación de tarjetas */
+  --color-input-border: #B0BEC5;   /* Borde de campos en reposo */
+  --color-link: #4D00CC;           /* Enlaces de texto */
+  --color-footer: #1C1A1A;         /* Pie de página oscuro */
+
+  /* Tipografía */
+  --font-family: 'Roboto', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --fs-page-title: 28px;
+  --lh-page-title: 36px;
+  --fs-card-title: 17px;
+  --fs-action: 16px;
+  --fs-body: 16px;
+  --fs-nav: 15px;
+  --fs-label: 14px;
+  --fs-meta: 13px;
+  --fs-nav-mobile: 11px;
+
+  /* Espaciado */
+  --space-4: 4px;
+  --space-6: 6px;
+  --space-8: 8px;
+  --space-12: 12px;
+  --space-14: 14px;
+  --space-16: 16px;
+  --space-18: 18px;
+  --space-24: 24px;
+  --space-32: 32px;
+
+  /* Medidas */
+  --radius-card: 12px;
+  --radius-field: 10px;
+  --radius-button: 24px;
+  --height-control: 48px;
+  --height-control-compact: 40px;
+  --container-max: 1100px;
+  --page-margin: 24px;
+  --gutter: 16px;
+  --shadow-card: 0 1px 3px rgba(28, 26, 26, 0.08);
+  --bottom-nav-height: 64px;
+}
+
+@media (max-width: 834px) {
+  :root {
+    --page-margin: 32px;
+  }
+}
+
+@media (max-width: 600px) {
+  :root {
+    --page-margin: 16px;
+  }
+}

@@ -1,0 +1,13 @@
+.booking {
+  max-width: 520px;
+  margin: 0 auto;
+}
+
+.booking__summary {
+  margin-top: var(--space-8);
+}
+
+.booking__form {
+  margin-top: var(--space-24);
+  padding: var(--space-24);
+}
